@@ -82,8 +82,3 @@ Before building visuals and DAX measures, `netflix_titles.csv` (**8,807 raw rows
 
 
 
-##  How to View or Run Locally
-
-1. **View Online (GitHub Pages):** Visit the live [GitHub Pages Showcase](https://<your-username>.github.io/netflix-powerbi-dashboard/) *(replace `<your-username>` with your GitHub username after enabling Pages in **Settings → Pages**)*.
-2. **Explore in Power BI:** Download `Netflix Dashboard.pbix` and open it with [Microsoft Power BI Desktop](https://powerbi.microsoft.com/desktop/).
-3. **Inspect ETL Steps:** In Power BI Desktop, navigate to **Home → Transform data** to review every Applied Step inside Power Query Editor.
