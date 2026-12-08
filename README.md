@@ -80,13 +80,7 @@ Before building visuals and DAX measures, `netflix_titles.csv` (**8,807 raw rows
 
 ---
 
-##  Tools & Techniques Used
 
-* **Power BI Desktop:** Data modeling, visual design, custom dark-theme branding, DAX measures, and interactive cross-filtering.
-* **Power Query (M):** Data type formatting (`date_added`, `release_year`), whitespace trimming, row filtering, null replacement, and duration parsing (`Duration in mins`).
-* **Visualizations Built:** KPI Cards, Horizontal Bar Charts, Donut Chart, Map Visual, and Stacked Area Trend Chart.
-
----
 
 ##  How to View or Run Locally
 
